@@ -17,5 +17,5 @@ If you use this software, I will apreciate if you let me know, but that is not a
 ## Documentation
 The documentation is a work in progress. Here is what is currently covered:
 
-- How to use
+- [How to use](https://github.com/atEaE/commandLineSelectableMenu/wiki/Usage)
 - About various options
