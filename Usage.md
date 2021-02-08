@@ -1,4 +1,3 @@
-# Usage
 ## Simple Menu
 This is the simplest way to implement a SelectableMenu.
 
