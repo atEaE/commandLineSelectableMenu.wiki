@@ -25,6 +25,8 @@ public class Program
 }
 ```
 
+![simple](https://github.com/atEaE/commandLineSelectableMenu/blob/master/docs/wiki/simple.gif)
+
 When no options are set, a SelectableMenu with arrows will be displayed.  
 The color of the selected object will not be changed.  
 Also, the selected menu will not be cleared and will remain in the console.  
@@ -70,6 +72,8 @@ public class Program
 }
 ```
 
+![arrow-chg](https://github.com/atEaE/commandLineSelectableMenu/blob/master/docs/wiki/arrow-chg.gif)
+
 ## Custom Menu2(No selection arrows & Color when selected)
 Select `ColorSelectedType` if you want to remove the arrow.
 
@@ -109,6 +113,8 @@ public class Program
 }
 ```
 
+![color-only](https://github.com/atEaE/commandLineSelectableMenu/blob/master/docs/wiki/color-only.gif)
+
 ## Custom Menu3(Clear menu after selection)
 Setting `IsClearAfterSelection = true` allows you to clear the menu after selection.
 
@@ -143,3 +149,5 @@ public class Program
     }
 }
 ```
+
+![clear-menu](https://github.com/atEaE/commandLineSelectableMenu/blob/master/docs/wiki/clear-menu.gif)
